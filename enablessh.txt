@@ -12,6 +12,8 @@ sed -i "s/#PubkeyAuthentication /PubkeyAuthentication yes/" /etc/ssh/sshd_config
 
 echo "AcceptEnv   *"  >> /etc/ssh/sshd_config
 
+echo "UseDNS no"  >> /etc/ssh/sshd_config
+
 echo "PermitUserEnvironment yes"  >> /etc/ssh/sshd_config
 
 
